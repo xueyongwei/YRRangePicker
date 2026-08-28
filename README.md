@@ -1,3 +1,5 @@
+
+
 # YRRangePicker
 
 [![CI Status](https://img.shields.io/travis/Yuri/YRRangePicker.svg?style=flat)](https://travis-ci.org/Yuri/YRRangePicker)
@@ -36,6 +38,7 @@ pod 'YRRangePicker'
 
 在需要的地方编码：
 ```
+import YRRangePicker
 let picker = YRRangePicker.init(pickType: .outside, frame: CGRect.init(x: 50, y: 100, width: 300, height: 40))
 picker.didUpdateRange = { min,max in
     print("min:\(min) , max:\(max)")
